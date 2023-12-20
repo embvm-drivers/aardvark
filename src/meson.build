@@ -38,7 +38,8 @@ aardvark_vendor_native = static_library('aardvark_vendor_native',
 	c_args: [
 		'-DAARDVARK_LIBRARY_PATH="' + aardvark_library_loc + '"'
 	],
-	native: true
+	native: true,
+	build_by_default: meson.is_subproject() == false
 )
 
 aardvark_native = static_library('aardvark_native',
